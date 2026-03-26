@@ -1,0 +1,93 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.647,
+        "y": 5.185
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.852088888888889,
+        "y": 6.276222222222223
+      },
+      "isLocked": false,
+      "linkedName": "LeftShoot"
+    },
+    {
+      "anchor": {
+        "x": 3.553688888888889,
+        "y": 7.504022222222222
+      },
+      "prevControl": {
+        "x": 2.8679371354059935,
+        "y": 7.256389644575623
+      },
+      "nextControl": {
+        "x": 3.9044888888888893,
+        "y": 7.630699999999999
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.213922222222224,
+        "y": 6.724466666666667
+      },
+      "prevControl": {
+        "x": 5.5513,
+        "y": 7.513766666666667
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Second Run Left Neutral Zone"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1,
+      "rotationDegrees": 180.0
+    },
+    {
+      "waypointRelativePos": 1.6182572614107782,
+      "rotationDegrees": 180.0
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 1.2480818414322228,
+      "maxWaypointRelativePos": 1.9437340153452685,
+      "constraints": {
+        "maxVelocity": 3.0,
+        "maxAcceleration": 1.5,
+        "maxAngularVelocity": 180.0,
+        "maxAngularAcceleration": 180.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 90.0
+  },
+  "reversed": false,
+  "folder": "Stage 2",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 45.0
+  },
+  "useDefaultConstraints": true
+}

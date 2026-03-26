@@ -1,0 +1,82 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 6.213922222222224,
+        "y": 1.316299999999999
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 5.48308888888889,
+        "y": 1.5404222222222224
+      },
+      "isLocked": false,
+      "linkedName": "Second Run Right to Left Neutral Zone Right "
+    },
+    {
+      "anchor": {
+        "x": 5.716955555555555,
+        "y": 4.054488888888889
+      },
+      "prevControl": {
+        "x": 5.716955555555555,
+        "y": 3.5282888888888877
+      },
+      "nextControl": {
+        "x": 5.716955555555555,
+        "y": 4.561574647822801
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.213922222222224,
+        "y": 6.724466666666667
+      },
+      "prevControl": {
+        "x": 5.531811111111112,
+        "y": 6.529577777777778
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Second Run Right to Left Neutral Zone Left"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "IntakeNoTimeout",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": 2,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "IntakeNoTimeout"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "reversed": false,
+  "folder": "Neutral Zone Paths",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "useDefaultConstraints": true
+}

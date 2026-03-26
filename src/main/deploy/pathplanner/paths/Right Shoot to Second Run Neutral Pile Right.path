@@ -1,0 +1,79 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.4,
+        "y": 3.0
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.283066666666667,
+        "y": 1.6552666666666678
+      },
+      "isLocked": false,
+      "linkedName": "Right Shoot"
+    },
+    {
+      "anchor": {
+        "x": 3.9142333333333337,
+        "y": 0.575722222222222
+      },
+      "prevControl": {
+        "x": 3.485025905134359,
+        "y": 0.6138739936176871
+      },
+      "nextControl": {
+        "x": 4.352733333333333,
+        "y": 0.5367444444444436
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.213922222222224,
+        "y": 1.316299999999999
+      },
+      "prevControl": {
+        "x": 6.126222222222222,
+        "y": 0.6049555555555549
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Second Run Right to Left Neutral Zone Right "
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.6954356846473153,
+      "rotationDegrees": 180.0
+    },
+    {
+      "waypointRelativePos": 1.4356846473029112,
+      "rotationDegrees": 180.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "reversed": false,
+  "folder": "Stage 2",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 43.7477414146049
+  },
+  "useDefaultConstraints": true
+}

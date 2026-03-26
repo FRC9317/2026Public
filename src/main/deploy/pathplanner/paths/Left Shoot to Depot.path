@@ -1,0 +1,119 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.647,
+        "y": 5.185
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.014066666666667,
+        "y": 6.987566666666667
+      },
+      "isLocked": false,
+      "linkedName": "LeftShoot"
+    },
+    {
+      "anchor": {
+        "x": 0.9519222222222223,
+        "y": 7.3675999999999995
+      },
+      "prevControl": {
+        "x": 1.5560777777777783,
+        "y": 7.6112111111111105
+      },
+      "nextControl": {
+        "x": 0.5683912401530413,
+        "y": 7.212950410455975
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.46,
+        "y": 6.8
+      },
+      "prevControl": {
+        "x": 0.4595160125478254,
+        "y": 7.082119919934159
+      },
+      "nextControl": {
+        "x": 0.4604839874521746,
+        "y": 6.517880080065841
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.46,
+        "y": 5.6
+      },
+      "prevControl": {
+        "x": 0.4600000000000001,
+        "y": 6.194411111111111
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Depot"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 1.3965260545905631,
+      "maxWaypointRelativePos": 3.0,
+      "constraints": {
+        "maxVelocity": 0.6,
+        "maxAcceleration": 3.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "DepotIntake",
+      "waypointRelativePos": 0.6925795053003537,
+      "endWaypointRelativePos": 2.0,
+      "command": {
+        "type": "parallel",
+        "data": {
+          "commands": [
+            {
+              "type": "named",
+              "data": {
+                "name": "IntakeNoTimeout"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 90.0
+  },
+  "reversed": false,
+  "folder": "Stage 1",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 45.0
+  },
+  "useDefaultConstraints": true
+}
